@@ -1,0 +1,1 @@
+select macongty, tencongty, tengiaodich, diachi, dienthoai, fax, email from NHACUNGCAP;
